@@ -3,5 +3,13 @@
   {
     "repo": "Vulnetix/advisory-database",
     "reason": "Advisory database; automated false-positive malware flag on governed-agent-sdlc 0.7.0, withdrawn 25/10 (found 26/10)"
+  },
+  {
+    "repo": "hahunavth/hogtop",
+    "reason": "Lists calmrun in its comparison of similar tools (found 30/11)"
+  },
+  {
+    "repo": "K4Z3X0R/NguyenNgocAnhTu",
+    "reason": "CSV list of public repositories that links aegis-net (found 30/11)"
   }
 ]
