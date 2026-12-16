@@ -1,109 +1,109 @@
 {
-  "total": 66108,
+  "total": 66608,
   "packages": [
     {
       "source": "npm",
       "name": "@dynamic-field-kit/core",
-      "total": 6705,
-      "last30": 1596,
+      "total": 6725,
+      "last30": 1606,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/core"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/react",
-      "total": 5731,
-      "last30": 1386,
+      "total": 5750,
+      "last30": 1395,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/react"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/vue",
-      "total": 4604,
-      "last30": 1217,
+      "total": 4636,
+      "last30": 1246,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/vue"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/angular",
-      "total": 5946,
-      "last30": 1403,
+      "total": 5965,
+      "last30": 1408,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/angular"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/svelte",
-      "total": 2144,
-      "last30": 1032,
+      "total": 2191,
+      "last30": 1075,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/svelte"
     },
     {
       "source": "npm",
       "name": "openapi-postman-test-generator",
-      "total": 3125,
-      "last30": 1248,
+      "total": 3133,
+      "last30": 1252,
       "url": "https://www.npmjs.com/package/openapi-postman-test-generator"
     },
     {
       "source": "npm",
       "name": "md-pdf-studio",
-      "total": 4112,
-      "last30": 1609,
+      "total": 4183,
+      "last30": 1670,
       "url": "https://www.npmjs.com/package/md-pdf-studio"
     },
     {
       "source": "npm",
       "name": "repokeeper",
-      "total": 7856,
-      "last30": 1901,
+      "total": 8065,
+      "last30": 2106,
       "url": "https://www.npmjs.com/package/repokeeper"
     },
     {
       "source": "npm",
       "name": "aiws-factory",
-      "total": 3987,
-      "last30": 1692,
+      "total": 3988,
+      "last30": 1687,
       "url": "https://www.npmjs.com/package/aiws-factory"
     },
     {
       "source": "npm",
       "name": "openapi-drift",
-      "total": 2446,
-      "last30": 1110,
+      "total": 2460,
+      "last30": 949,
       "url": "https://www.npmjs.com/package/openapi-drift"
     },
     {
       "source": "npm",
       "name": "mv3-remote-code-check",
-      "total": 1995,
-      "last30": 749,
+      "total": 2009,
+      "last30": 757,
       "url": "https://www.npmjs.com/package/mv3-remote-code-check"
     },
     {
       "source": "npm",
       "name": "reviewproof",
-      "total": 2736,
-      "last30": 1449,
+      "total": 2738,
+      "last30": 1286,
       "url": "https://www.npmjs.com/package/reviewproof"
     },
     {
       "source": "npm",
       "name": "@vannt-dev/lane",
-      "total": 1562,
-      "last30": 1562,
+      "total": 1563,
+      "last30": 1563,
       "url": "https://www.npmjs.com/package/@vannt-dev/lane"
     },
     {
       "source": "npm",
       "name": "calmrun",
-      "total": 2759,
-      "last30": 2759,
+      "total": 2767,
+      "last30": 2767,
       "url": "https://www.npmjs.com/package/calmrun"
     },
     {
       "source": "PyPI",
       "name": "governed-agent-sdlc",
-      "total": 8580,
-      "last30": 3977,
+      "total": 8613,
+      "last30": 3962,
       "url": "https://pypi.org/project/governed-agent-sdlc/"
     },
     {
@@ -116,14 +116,14 @@
     {
       "source": "GitHub Releases",
       "name": "aegis-net",
-      "total": 745,
+      "total": 746,
       "last30": null,
       "url": "https://github.com/vannt-dev/aegis-net/releases"
     },
     {
       "source": "GitHub Releases",
       "name": "nimbleclip",
-      "total": 298,
+      "total": 299,
       "last30": null,
       "url": "https://github.com/vannt-dev/nimbleclip/releases"
     },

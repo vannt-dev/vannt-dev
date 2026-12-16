@@ -1,29 +1,29 @@
 # Download stats
 
-Updated daily by [download-stats](../.github/workflows/download-stats.yml). Last run: 2026-12-15 21:40 UTC.
+Updated daily by [download-stats](../.github/workflows/download-stats.yml). Last run: 2026-12-16 13:28 UTC.
 
-**Total downloads: 66,108** (npm + PyPI + crates.io + GitHub release assets).
+**Total downloads: 66,608** (npm + PyPI + crates.io + GitHub release assets).
 
 | Package | Source | Total | Last 30 days |
 | --- | --- | ---: | ---: |
-| [governed-agent-sdlc](https://pypi.org/project/governed-agent-sdlc/) | PyPI | 8,580 | 3,977 |
-| [repokeeper](https://www.npmjs.com/package/repokeeper) | npm | 7,856 | 1,901 |
-| [@dynamic-field-kit/core](https://www.npmjs.com/package/@dynamic-field-kit/core) | npm | 6,705 | 1,596 |
-| [@dynamic-field-kit/angular](https://www.npmjs.com/package/@dynamic-field-kit/angular) | npm | 5,946 | 1,403 |
-| [@dynamic-field-kit/react](https://www.npmjs.com/package/@dynamic-field-kit/react) | npm | 5,731 | 1,386 |
-| [@dynamic-field-kit/vue](https://www.npmjs.com/package/@dynamic-field-kit/vue) | npm | 4,604 | 1,217 |
-| [md-pdf-studio](https://www.npmjs.com/package/md-pdf-studio) | npm | 4,112 | 1,609 |
-| [aiws-factory](https://www.npmjs.com/package/aiws-factory) | npm | 3,987 | 1,692 |
-| [openapi-postman-test-generator](https://www.npmjs.com/package/openapi-postman-test-generator) | npm | 3,125 | 1,248 |
-| [calmrun](https://www.npmjs.com/package/calmrun) | npm | 2,759 | 2,759 |
-| [reviewproof](https://www.npmjs.com/package/reviewproof) | npm | 2,736 | 1,449 |
-| [openapi-drift](https://www.npmjs.com/package/openapi-drift) | npm | 2,446 | 1,110 |
-| [@dynamic-field-kit/svelte](https://www.npmjs.com/package/@dynamic-field-kit/svelte) | npm | 2,144 | 1,032 |
-| [mv3-remote-code-check](https://www.npmjs.com/package/mv3-remote-code-check) | npm | 1,995 | 749 |
-| [@vannt-dev/lane](https://www.npmjs.com/package/@vannt-dev/lane) | npm | 1,562 | 1,562 |
-| [aegis-net](https://github.com/vannt-dev/aegis-net/releases) | GitHub Releases | 745 | — |
+| [governed-agent-sdlc](https://pypi.org/project/governed-agent-sdlc/) | PyPI | 8,613 | 3,962 |
+| [repokeeper](https://www.npmjs.com/package/repokeeper) | npm | 8,065 | 2,106 |
+| [@dynamic-field-kit/core](https://www.npmjs.com/package/@dynamic-field-kit/core) | npm | 6,725 | 1,606 |
+| [@dynamic-field-kit/angular](https://www.npmjs.com/package/@dynamic-field-kit/angular) | npm | 5,965 | 1,408 |
+| [@dynamic-field-kit/react](https://www.npmjs.com/package/@dynamic-field-kit/react) | npm | 5,750 | 1,395 |
+| [@dynamic-field-kit/vue](https://www.npmjs.com/package/@dynamic-field-kit/vue) | npm | 4,636 | 1,246 |
+| [md-pdf-studio](https://www.npmjs.com/package/md-pdf-studio) | npm | 4,183 | 1,670 |
+| [aiws-factory](https://www.npmjs.com/package/aiws-factory) | npm | 3,988 | 1,687 |
+| [openapi-postman-test-generator](https://www.npmjs.com/package/openapi-postman-test-generator) | npm | 3,133 | 1,252 |
+| [calmrun](https://www.npmjs.com/package/calmrun) | npm | 2,767 | 2,767 |
+| [reviewproof](https://www.npmjs.com/package/reviewproof) | npm | 2,738 | 1,286 |
+| [openapi-drift](https://www.npmjs.com/package/openapi-drift) | npm | 2,460 | 949 |
+| [@dynamic-field-kit/svelte](https://www.npmjs.com/package/@dynamic-field-kit/svelte) | npm | 2,191 | 1,075 |
+| [mv3-remote-code-check](https://www.npmjs.com/package/mv3-remote-code-check) | npm | 2,009 | 757 |
+| [@vannt-dev/lane](https://www.npmjs.com/package/@vannt-dev/lane) | npm | 1,563 | 1,563 |
+| [aegis-net](https://github.com/vannt-dev/aegis-net/releases) | GitHub Releases | 746 | — |
 | [calmrun](https://github.com/vannt-dev/calmrun/releases) | GitHub Releases | 519 | — |
-| [nimbleclip](https://github.com/vannt-dev/nimbleclip/releases) | GitHub Releases | 298 | — |
+| [nimbleclip](https://github.com/vannt-dev/nimbleclip/releases) | GitHub Releases | 299 | — |
 | [calmrun](https://crates.io/crates/calmrun) | crates.io | 71 | 71 |
 | [convert-md-to-pdf](https://github.com/vannt-dev/convert-md-to-pdf/releases) | GitHub Releases | 49 | — |
 | [network-overrides-devtools](https://github.com/vannt-dev/network-overrides-devtools/releases) | GitHub Releases | 48 | — |
