@@ -1,88 +1,88 @@
 {
-  "total": 66608,
+  "total": 66715,
   "packages": [
     {
       "source": "npm",
       "name": "@dynamic-field-kit/core",
       "total": 6725,
-      "last30": 1606,
+      "last30": 1424,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/core"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/react",
       "total": 5750,
-      "last30": 1395,
+      "last30": 1242,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/react"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/vue",
       "total": 4636,
-      "last30": 1246,
+      "last30": 1091,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/vue"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/angular",
       "total": 5965,
-      "last30": 1408,
+      "last30": 1260,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/angular"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/svelte",
       "total": 2191,
-      "last30": 1075,
+      "last30": 930,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/svelte"
     },
     {
       "source": "npm",
       "name": "openapi-postman-test-generator",
       "total": 3133,
-      "last30": 1252,
+      "last30": 1250,
       "url": "https://www.npmjs.com/package/openapi-postman-test-generator"
     },
     {
       "source": "npm",
       "name": "md-pdf-studio",
       "total": 4183,
-      "last30": 1670,
+      "last30": 1499,
       "url": "https://www.npmjs.com/package/md-pdf-studio"
     },
     {
       "source": "npm",
       "name": "repokeeper",
       "total": 8065,
-      "last30": 2106,
+      "last30": 2102,
       "url": "https://www.npmjs.com/package/repokeeper"
     },
     {
       "source": "npm",
       "name": "aiws-factory",
       "total": 3988,
-      "last30": 1687,
+      "last30": 1521,
       "url": "https://www.npmjs.com/package/aiws-factory"
     },
     {
       "source": "npm",
       "name": "openapi-drift",
       "total": 2460,
-      "last30": 949,
+      "last30": 930,
       "url": "https://www.npmjs.com/package/openapi-drift"
     },
     {
       "source": "npm",
       "name": "mv3-remote-code-check",
       "total": 2009,
-      "last30": 757,
+      "last30": 756,
       "url": "https://www.npmjs.com/package/mv3-remote-code-check"
     },
     {
       "source": "npm",
       "name": "reviewproof",
       "total": 2738,
-      "last30": 1286,
+      "last30": 1262,
       "url": "https://www.npmjs.com/package/reviewproof"
     },
     {
@@ -102,8 +102,8 @@
     {
       "source": "PyPI",
       "name": "governed-agent-sdlc",
-      "total": 8613,
-      "last30": 3962,
+      "total": 8719,
+      "last30": 3770,
       "url": "https://pypi.org/project/governed-agent-sdlc/"
     },
     {
@@ -116,7 +116,7 @@
     {
       "source": "GitHub Releases",
       "name": "aegis-net",
-      "total": 746,
+      "total": 747,
       "last30": null,
       "url": "https://github.com/vannt-dev/aegis-net/releases"
     },
