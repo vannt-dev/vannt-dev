@@ -11,5 +11,17 @@
   {
     "repo": "K4Z3X0R/NguyenNgocAnhTu",
     "reason": "CSV list of public repositories that links aegis-net (found 30/11)"
+  },
+  {
+    "repo": "karanb192/awesome-claude-code-mods",
+    "reason": "Directory of Claude Code mods; lists token-efficient-work-band and links back (found 07/12)"
+  },
+  {
+    "repo": "opencue/cuecards",
+    "reason": "Auto-generated skill index; lists ai-engineering-skills and links back (found 14/12)"
+  },
+  {
+    "repo": "capuz/silentstars",
+    "reason": "Project directory; aegis-net page with repo stats and README intro, links back (found 21/12)"
   }
 ]
