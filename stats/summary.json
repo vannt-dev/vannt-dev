@@ -1,109 +1,109 @@
 {
-  "total": 72740,
+  "total": 73062,
   "packages": [
     {
       "source": "npm",
       "name": "@dynamic-field-kit/core",
-      "total": 6945,
-      "last30": 1177,
+      "total": 6966,
+      "last30": 1180,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/core"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/react",
-      "total": 5999,
-      "last30": 1086,
+      "total": 6019,
+      "last30": 1095,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/react"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/vue",
-      "total": 4835,
-      "last30": 909,
+      "total": 4877,
+      "last30": 941,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/vue"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/angular",
-      "total": 6234,
-      "last30": 1075,
+      "total": 6257,
+      "last30": 1089,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/angular"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/svelte",
-      "total": 2340,
-      "last30": 685,
+      "total": 2366,
+      "last30": 701,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/svelte"
     },
     {
       "source": "npm",
       "name": "openapi-postman-test-generator",
-      "total": 3683,
-      "last30": 1371,
+      "total": 3693,
+      "last30": 1376,
       "url": "https://www.npmjs.com/package/openapi-postman-test-generator"
     },
     {
       "source": "npm",
       "name": "md-pdf-studio",
-      "total": 5035,
-      "last30": 1641,
+      "total": 5061,
+      "last30": 1651,
       "url": "https://www.npmjs.com/package/md-pdf-studio"
     },
     {
       "source": "npm",
       "name": "repokeeper",
-      "total": 8313,
-      "last30": 1758,
+      "total": 8341,
+      "last30": 1767,
       "url": "https://www.npmjs.com/package/repokeeper"
     },
     {
       "source": "npm",
       "name": "aiws-factory",
-      "total": 4180,
-      "last30": 865,
+      "total": 4191,
+      "last30": 690,
       "url": "https://www.npmjs.com/package/aiws-factory"
     },
     {
       "source": "npm",
       "name": "openapi-drift",
-      "total": 2772,
-      "last30": 856,
+      "total": 2781,
+      "last30": 847,
       "url": "https://www.npmjs.com/package/openapi-drift"
     },
     {
       "source": "npm",
       "name": "mv3-remote-code-check",
-      "total": 2725,
-      "last30": 1246,
+      "total": 2750,
+      "last30": 1266,
       "url": "https://www.npmjs.com/package/mv3-remote-code-check"
     },
     {
       "source": "npm",
       "name": "reviewproof",
-      "total": 2875,
-      "last30": 806,
+      "total": 2884,
+      "last30": 799,
       "url": "https://www.npmjs.com/package/reviewproof"
     },
     {
       "source": "npm",
       "name": "@vannt-dev/lane",
-      "total": 1663,
-      "last30": 692,
+      "total": 1668,
+      "last30": 689,
       "url": "https://www.npmjs.com/package/@vannt-dev/lane"
     },
     {
       "source": "npm",
       "name": "calmrun",
-      "total": 3146,
-      "last30": 1524,
+      "total": 3160,
+      "last30": 1520,
       "url": "https://www.npmjs.com/package/calmrun"
     },
     {
       "source": "PyPI",
       "name": "governed-agent-sdlc",
-      "total": 9768,
-      "last30": 3506,
+      "total": 9784,
+      "last30": 3492,
       "url": "https://pypi.org/project/governed-agent-sdlc/"
     },
     {
@@ -116,7 +116,7 @@
     {
       "source": "GitHub Releases",
       "name": "aegis-net",
-      "total": 1009,
+      "total": 1045,
       "last30": null,
       "url": "https://github.com/vannt-dev/aegis-net/releases"
     },
@@ -165,7 +165,7 @@
     {
       "source": "GitHub Releases",
       "name": "calmrun",
-      "total": 571,
+      "total": 572,
       "last30": null,
       "url": "https://github.com/vannt-dev/calmrun/releases"
     }
@@ -174,7 +174,7 @@
     {
       "name": "Network Overrides",
       "id": "holdjgmcnpelgclhopiejilhhkfcmpba",
-      "users": "189"
+      "users": "191"
     },
     {
       "name": "Markdown to PDF",
@@ -184,7 +184,7 @@
     {
       "name": "Region Snap",
       "id": "gdcpiocagphfbomdokhfomjnecnjfcon",
-      "users": "not shown yet"
+      "users": "2"
     },
     {
       "name": "Universal File Converter",
