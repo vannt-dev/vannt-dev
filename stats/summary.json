@@ -1,129 +1,129 @@
 {
-  "total": 73062,
+  "total": 73104,
   "packages": [
     {
       "source": "npm",
       "name": "@dynamic-field-kit/core",
       "total": 6966,
-      "last30": 1180,
+      "last30": 1130,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/core"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/react",
       "total": 6019,
-      "last30": 1095,
+      "last30": 1052,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/react"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/vue",
       "total": 4877,
-      "last30": 941,
+      "last30": 902,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/vue"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/angular",
       "total": 6257,
-      "last30": 1089,
+      "last30": 1045,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/angular"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/svelte",
       "total": 2366,
-      "last30": 701,
+      "last30": 675,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/svelte"
     },
     {
       "source": "npm",
       "name": "openapi-postman-test-generator",
       "total": 3693,
-      "last30": 1376,
+      "last30": 1359,
       "url": "https://www.npmjs.com/package/openapi-postman-test-generator"
     },
     {
       "source": "npm",
       "name": "md-pdf-studio",
       "total": 5061,
-      "last30": 1651,
+      "last30": 1591,
       "url": "https://www.npmjs.com/package/md-pdf-studio"
     },
     {
       "source": "npm",
       "name": "repokeeper",
       "total": 8341,
-      "last30": 1767,
+      "last30": 1682,
       "url": "https://www.npmjs.com/package/repokeeper"
     },
     {
       "source": "npm",
       "name": "aiws-factory",
       "total": 4191,
-      "last30": 690,
+      "last30": 535,
       "url": "https://www.npmjs.com/package/aiws-factory"
     },
     {
       "source": "npm",
       "name": "openapi-drift",
       "total": 2781,
-      "last30": 847,
+      "last30": 841,
       "url": "https://www.npmjs.com/package/openapi-drift"
     },
     {
       "source": "npm",
       "name": "mv3-remote-code-check",
       "total": 2750,
-      "last30": 1266,
+      "last30": 1248,
       "url": "https://www.npmjs.com/package/mv3-remote-code-check"
     },
     {
       "source": "npm",
       "name": "reviewproof",
       "total": 2884,
-      "last30": 799,
+      "last30": 576,
       "url": "https://www.npmjs.com/package/reviewproof"
     },
     {
       "source": "npm",
       "name": "@vannt-dev/lane",
       "total": 1668,
-      "last30": 689,
+      "last30": 471,
       "url": "https://www.npmjs.com/package/@vannt-dev/lane"
     },
     {
       "source": "npm",
       "name": "calmrun",
       "total": 3160,
-      "last30": 1520,
+      "last30": 1277,
       "url": "https://www.npmjs.com/package/calmrun"
     },
     {
       "source": "PyPI",
       "name": "governed-agent-sdlc",
-      "total": 9784,
-      "last30": 3492,
+      "total": 9811,
+      "last30": 3471,
       "url": "https://pypi.org/project/governed-agent-sdlc/"
     },
     {
       "source": "crates.io",
       "name": "calmrun",
       "total": 79,
-      "last30": 23,
+      "last30": 16,
       "url": "https://crates.io/crates/calmrun"
     },
     {
       "source": "GitHub Releases",
       "name": "aegis-net",
-      "total": 1045,
+      "total": 1047,
       "last30": null,
       "url": "https://github.com/vannt-dev/aegis-net/releases"
     },
     {
       "source": "GitHub Releases",
       "name": "nimbleclip",
-      "total": 338,
+      "total": 349,
       "last30": null,
       "url": "https://github.com/vannt-dev/nimbleclip/releases"
     },
@@ -165,7 +165,7 @@
     {
       "source": "GitHub Releases",
       "name": "calmrun",
-      "total": 572,
+      "total": 574,
       "last30": null,
       "url": "https://github.com/vannt-dev/calmrun/releases"
     }
@@ -174,22 +174,22 @@
     {
       "name": "Network Overrides",
       "id": "holdjgmcnpelgclhopiejilhhkfcmpba",
-      "users": "191"
+      "users": "185"
     },
     {
       "name": "Markdown to PDF",
       "id": "djikikejkmkklfeklfmddaadilhahamj",
-      "users": "60"
+      "users": "61"
     },
     {
       "name": "Region Snap",
       "id": "gdcpiocagphfbomdokhfomjnecnjfcon",
-      "users": "2"
+      "users": "3"
     },
     {
       "name": "Universal File Converter",
       "id": "bekbobpfdajniiiiadbpiedlbhccidnp",
-      "users": "9"
+      "users": "8"
     }
   ]
 }
