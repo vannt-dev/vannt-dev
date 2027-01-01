@@ -1,129 +1,129 @@
 {
-  "total": 73466,
+  "total": 74049,
   "packages": [
     {
       "source": "npm",
       "name": "@dynamic-field-kit/core",
-      "total": 6996,
-      "last30": 1148,
+      "total": 7010,
+      "last30": 1157,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/core"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/react",
-      "total": 6076,
-      "last30": 1100,
+      "total": 6077,
+      "last30": 1092,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/react"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/vue",
-      "total": 4898,
-      "last30": 913,
+      "total": 4900,
+      "last30": 911,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/vue"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/angular",
-      "total": 6274,
-      "last30": 1049,
+      "total": 6284,
+      "last30": 1056,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/angular"
     },
     {
       "source": "npm",
       "name": "@dynamic-field-kit/svelte",
-      "total": 2372,
-      "last30": 674,
+      "total": 2548,
+      "last30": 844,
       "url": "https://www.npmjs.com/package/@dynamic-field-kit/svelte"
     },
     {
       "source": "npm",
       "name": "openapi-postman-test-generator",
-      "total": 3719,
-      "last30": 1353,
+      "total": 3723,
+      "last30": 1355,
       "url": "https://www.npmjs.com/package/openapi-postman-test-generator"
     },
     {
       "source": "npm",
       "name": "md-pdf-studio",
-      "total": 5093,
-      "last30": 1595,
+      "total": 5100,
+      "last30": 1587,
       "url": "https://www.npmjs.com/package/md-pdf-studio"
     },
     {
       "source": "npm",
       "name": "repokeeper",
-      "total": 8372,
-      "last30": 1698,
+      "total": 8419,
+      "last30": 1737,
       "url": "https://www.npmjs.com/package/repokeeper"
     },
     {
       "source": "npm",
       "name": "aiws-factory",
-      "total": 4205,
-      "last30": 527,
+      "total": 4206,
+      "last30": 500,
       "url": "https://www.npmjs.com/package/aiws-factory"
     },
     {
       "source": "npm",
       "name": "openapi-drift",
-      "total": 2794,
-      "last30": 827,
+      "total": 2797,
+      "last30": 825,
       "url": "https://www.npmjs.com/package/openapi-drift"
     },
     {
       "source": "npm",
       "name": "mv3-remote-code-check",
-      "total": 2772,
-      "last30": 1268,
+      "total": 2778,
+      "last30": 1271,
       "url": "https://www.npmjs.com/package/mv3-remote-code-check"
     },
     {
       "source": "npm",
       "name": "reviewproof",
-      "total": 2899,
-      "last30": 578,
+      "total": 2902,
+      "last30": 559,
       "url": "https://www.npmjs.com/package/reviewproof"
     },
     {
       "source": "npm",
       "name": "@vannt-dev/lane",
-      "total": 1673,
-      "last30": 459,
+      "total": 1683,
+      "last30": 446,
       "url": "https://www.npmjs.com/package/@vannt-dev/lane"
     },
     {
       "source": "npm",
       "name": "calmrun",
-      "total": 3180,
-      "last30": 1274,
+      "total": 3391,
+      "last30": 1432,
       "url": "https://www.npmjs.com/package/calmrun"
     },
     {
       "source": "PyPI",
       "name": "governed-agent-sdlc",
-      "total": 9842,
-      "last30": 3461,
+      "total": 9859,
+      "last30": 3454,
       "url": "https://pypi.org/project/governed-agent-sdlc/"
     },
     {
       "source": "crates.io",
       "name": "calmrun",
-      "total": 79,
-      "last30": 16,
+      "total": 81,
+      "last30": 18,
       "url": "https://crates.io/crates/calmrun"
     },
     {
       "source": "GitHub Releases",
       "name": "aegis-net",
-      "total": 1058,
+      "total": 1071,
       "last30": null,
       "url": "https://github.com/vannt-dev/aegis-net/releases"
     },
     {
       "source": "GitHub Releases",
       "name": "nimbleclip",
-      "total": 360,
+      "total": 371,
       "last30": null,
       "url": "https://github.com/vannt-dev/nimbleclip/releases"
     },
@@ -165,7 +165,7 @@
     {
       "source": "GitHub Releases",
       "name": "calmrun",
-      "total": 574,
+      "total": 619,
       "last30": null,
       "url": "https://github.com/vannt-dev/calmrun/releases"
     }
@@ -174,12 +174,12 @@
     {
       "name": "Network Overrides",
       "id": "holdjgmcnpelgclhopiejilhhkfcmpba",
-      "users": "177"
+      "users": "171"
     },
     {
       "name": "Markdown to PDF",
       "id": "djikikejkmkklfeklfmddaadilhahamj",
-      "users": "61"
+      "users": "58"
     },
     {
       "name": "Region Snap",
